@@ -29,9 +29,9 @@ member:   CyberKnight (CTF & Research club) @ TDTU
 motto:    Think Like a Hacker – Act Like a Knight
 ```
 
-Sinh viên đang học tấn công để hiểu phòng thủ: tự dựng lab, phá, ghi lại,
-rồi viết write-up. Mục tiêu gần: đi từ CTF sang **pentest web** và **bug bounty** thật,
-song song đọc và làm **security research**.
+Student learning offense to understand defense: build a lab, break it, take notes,
+write it up. Next step: moving from CTF to real **web pentesting** and **bug bounty**,
+alongside **security research**.
 
 ---
 
@@ -66,7 +66,7 @@ RED TEAM PATH
 
 ## `> practicing_on`
 
-| Nền tảng | Hướng | Trạng thái |
+| Platform | Focus | Status |
 |---|---|---|
 | [PortSwigger Web Security Academy](https://portswigger.net/web-security) | Web vulnerabilities | in progress |
 | [Hack The Box](https://www.hackthebox.com/) | Machines · Challenges | in progress |
@@ -77,15 +77,15 @@ RED TEAM PATH
 
 ## `> selected_work`
 
-**[CTF writeups](https://github.com/Katsuo-3107/CTF)**: lời giải, script và phân tích từ 8 giải CTF năm 2026.
+**[CTF writeups](https://github.com/Katsuo-3107/CTF)**: solutions, solver scripts and analysis from 8 CTFs in 2026.
 
-| Giải | Bài | Kỹ thuật |
+| Event | Challenge | Technique |
 |---|---|---|
-| **LYKN CTF 2026** · 63/658 (top ~10%) | [Shortcut](https://github.com/Katsuo-3107/CTF/tree/main/LYKN%20CTF%202026/Crypto/Shortcut) · [Whispering](https://github.com/Katsuo-3107/CTF/tree/main/LYKN%20CTF%202026/Crypto/Whispering) | RSA leak · lattice (NTRU-like) |
+| **LYKN CTF 2026** · 63/658 (top ~10%) | [Shortcut](https://github.com/Katsuo-3107/CTF/tree/main/LYKN%20CTF%202026/Crypto/Shortcut) · [Whispering](https://github.com/Katsuo-3107/CTF/tree/main/LYKN%20CTF%202026/Crypto/Whispering) | RSA leak · NTRU-like lattice |
 | **OmniCTF 2026 Quals** | [Scp](https://github.com/Katsuo-3107/CTF/tree/main/OmniCTF%202026%20Quals/Web/Scp) | HTTP/2 request smuggling + SSTI |
-| **OmniCTF 2026 Quals** | [dual_linera](https://github.com/Katsuo-3107/CTF/tree/main/OmniCTF%202026%20Quals/Crypto/dual_linera) | LWE hai modulus → LLL |
+| **OmniCTF 2026 Quals** | [dual_linera](https://github.com/Katsuo-3107/CTF/tree/main/OmniCTF%202026%20Quals/Crypto/dual_linera) | two-modulus LWE → LLL |
 | **V1T CTF 2026** · 140/952 | [Hextrap](https://github.com/Katsuo-3107/CTF/tree/main/V1T%20CTF%202026/Crypto/Hextrap) | Lenstra ECM |
-| **Kali Team CTF 2026** · 153/645 | [Whispering Feather](https://github.com/Katsuo-3107/CTF/tree/main/Kali%20Team%20CTF%202026/Reverse/Whispering%20Feather) | Reverse aarch64, QEMU + gdb |
+| **Kali Team CTF 2026** · 153/645 | [Whispering Feather](https://github.com/Katsuo-3107/CTF/tree/main/Kali%20Team%20CTF%202026/Reverse/Whispering%20Feather) | aarch64 reverse, QEMU + gdb |
 
 ---
 
@@ -96,4 +96,4 @@ RED TEAM PATH
 <a href="https://ctftime.org/user/259931"><img src="https://img.shields.io/badge/CTFtime-profile-FF454B?style=flat-square" /></a>
 <a href="https://app.hackthebox.com/users/3124171"><img src="https://img.shields.io/badge/HackTheBox-profile-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" /></a>
 
-<sub>Chỉ kiểm thử trên lab của mình hoặc hệ thống có cho phép (CTF, bug bounty trong scope). Hack có đạo đức.</sub>
+<sub>I only test on my own labs or systems I am authorized to test (CTFs, in-scope bug bounty). Ethical hacking only.</sub>
