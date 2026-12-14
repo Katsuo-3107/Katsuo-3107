@@ -71,7 +71,7 @@ RED TEAM PATH
 | [PortSwigger Web Security Academy](https://portswigger.net/web-security) | Web vulnerabilities | in progress |
 | [Hack The Box](https://www.hackthebox.com/) | Machines · Challenges | in progress |
 | [TryHackMe](https://tryhackme.com/) | Guided labs | in progress |
-| [OverTheWire](https://overthewire.org/wargames/) | Linux · Bandit | in progress |
+| [OverTheWire](https://overthewire.org/wargames/) | Web · Natas | in progress |
 
 ---
 
